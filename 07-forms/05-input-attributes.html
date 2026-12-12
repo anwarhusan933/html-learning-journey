@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input Attributes</title>
+</head>
+<body>
+    <h1>HTML Input Attributes</h1>
+
+    <form>
+        <label for="username">Username:</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            value="Guest"
+            size="20"
+            maxlength="30"
+            readonly>
+
+        <label for="code">Course Code:</label>
+        <input
+            type="text"
+            id="code"
+            name="code"
+            pattern="[A-Z]{3}[0-9]{3}"
+            title="Three letters followed by three numbers"
+            required>
+    </form>
+</body>
+</html>
